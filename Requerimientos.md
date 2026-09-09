@@ -7,4 +7,4 @@
 |RQ03|Dar salida moto, se requiere placa, calcular valor a pagar 40pesos * minuto|@vinni|vinni9@gmail.com|
 |RQ04|Registrar pago-Valor a pagar-Tipo de pago(Efectivo, Nequi, etc...)|@vinni|vinni9@gmail.com|
 |RQ05|Generar reporte motos #Motos => Valor ingresado|@vinni|vinni9@gmail.com|
-|RQ05|Con GUI|@vinni|vinni9@gmail.com|
+|RQ06|Con GUI|@vinni|vinni9@gmail.com|
