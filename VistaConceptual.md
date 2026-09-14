@@ -1,3 +1,3 @@
 # Módelo de Clases
 
-<img width="847" height="162" alt="Diagrama01" src="https://github.com/user-attachments/assets/412565b2-6bba-4abf-bf0a-46f2ae41767a" />
+<img width="1734" height="593" alt="Car" src="https://github.com/user-attachments/assets/13416a70-cc61-467b-99a0-d9575938c500" />
